@@ -11,7 +11,7 @@
 | 영역 | 담당 |
 |---|---|
 | 프론트엔드 (React 화면) | poro832 |
-| 백엔드 · 크롤링 (Django REST API, Celery) | 팀원 |
+| 백엔드 · 크롤링 (Django REST API, Celery) | HyeRyeong125|
 
 ---
 
